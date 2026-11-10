@@ -251,11 +251,23 @@
     "song": "Alone In A Room",
     "guitar": "#0C090A"
   },
+  "A802": {
+    "code": "A802",
+    "name": "Asking Alexandria",
+    "song": "Antisocialist",
+    "guitar": "#0C090A"
+  },
    "A901": {
     "code": "A901",
     "name": "Avenged Sevenfold",
     "song": "STATICA",
     "guitar": "#B22222"
+  },
+   "A1001": {
+    "code": "A1001",
+    "name": "Avril Lavigne",
+    "song": "Take Me Away",
+    "guitar": "#0C090A"
   },
   "B101": {
     "code": "B101",
@@ -473,12 +485,6 @@
     "song": "Decadence",
     "guitar": "#0C090A"
   },
-  "D404": {
-    "code": "D404",
-    "name": "Disturbed",
-    "song": "Deify",
-    "guitar": "#0C090A"
-  },
   "D405": {
     "code": "D405",
     "name": "Disturbed",
@@ -661,156 +667,186 @@
   },
   "E101": {
     "code": "E101",
+    "name": "Earshot",
+    "song": "Wait",
+    "guitar": "#0C090A"
+  },
+  "E201": {
+    "code": "E201",
     "name": "Editors",
     "song": "Spiders",
     "guitar": "#B22222"
   },
-  "E102": {
-    "code": "E102",
+  "E202": {
+    "code": "E202",
     "name": "Editors",
     "song": "Sugar",
     "guitar": "#B22222"
   },
-  "E103": {
-    "code": "E103",
+  "E203": {
+    "code": "E203",
     "name": "Editors",
     "song": "The Racing Rats",
     "guitar": "#B22222"
   },
-  "E201": {
-    "code": "E201",
+  "E301": {
+    "code": "E301",
     "name": "Element Eighty",
     "song": "Broken Promises",
     "guitar": "#0C090A"
   },
-  "E301": {
-    "code": "E301",
+  "E401": {
+    "code": "E401",
     "name": "Enter Shikari",
     "song": "Anaesthetist",
     "guitar": "#0C090A"
   },
-  "E302": {
-    "code": "E302",
+  "E402": {
+    "code": "E402",
     "name": "Enter Shikari",
     "song": "It Hurts",
     "guitar": "#0C090A"
   },
-  "E303": {
-    "code": "E303",
+  "E403": {
+    "code": "E403",
     "name": "Enter Shikari",
     "song": "Meltdown",
     "guitar": "#0C090A"
   },
-  "E304": {
-    "code": "E304",
+  "E404": {
+    "code": "E404",
     "name": "Enter Shikari",
     "song": "The Flick Of A Switch I.",
     "guitar": "#B22222"
   },
-  "E305": {
-    "code": "E305",
+  "E405": {
+    "code": "E405",
     "name": "Enter Shikari",
     "song": "The Great Unknown",
     "guitar": "#0C090A"
   },
-  "E401": {
-    "code": "E401",
+  "E501": {
+    "code": "E501",
+    "name": "Evanescence",
+    "song": "Disappear",
+    "guitar": "#B22222"
+  },
+  "E502": {
+    "code": "E502",
     "name": "Evanescence",
     "song": "End Of The Dream",
     "guitar": "#0C090A"
   },
-  "E402": {
-    "code": "E402",
+  "E503": {
+    "code": "E503",
     "name": "Evanescence",
     "song": "Erase This",
     "guitar": "#B22222"
   },
-  "E403": {
-    "code": "E403",
+  "E504": {
+    "code": "E504",
     "name": "Evanescence",
     "song": "Oceans",
     "guitar": "#0C090A"
   },
-  "E404": {
-    "code": "E404",
+  "E505": {
+    "code": "E505",
     "name": "Evanescence",
     "song": "Sweet Sacrifice",
     "guitar": "#0C090A"
   },
-  "E501": {
-    "code": "E501",
+  "E601": {
+    "code": "E601",
     "name": "Everyone You Know",
     "song": "She Don't Dance",
     "guitar": "#B22222"
   },
   "F101": {
     "code": "F101",
-    "name": "Foals",
-    "song": "Milk And Black Spiders",
+    "name": "Faith No More",
+    "song": "Evidence",
     "guitar": "#B22222"
   },
   "F102": {
     "code": "F102",
+    "name": "Faith No More",
+    "song": "King For A Day",
+    "guitar": "#B22222"
+  },
+  "F201": {
+    "code": "F201",
+    "name": "Foals",
+    "song": "Milk And Black Spiders",
+    "guitar": "#B22222"
+  },
+  "F202": {
+    "code": "F202",
     "name": "Foals",
     "song": "The Runner",
     "guitar": "#0C090A"
   },
-  "F103": {
-    "code": "F103",
+  "F203": {
+    "code": "F203",
     "name": "Foals",
     "song": "What Went Down",
     "guitar": "#0C090A"
   },
   "G101": {
     "code": "G101",
-    "name": "Girls Aloud",
-    "song": "Life Got Cold",
+    "name": "Ghost",
+    "song": "Ritual",
     "guitar": "#B22222"
   },
   "G201": {
     "code": "G201",
+    "name": "Girls Aloud",
+    "song": "Life Got Cold",
+    "guitar": "#B22222"
+  },
+  "G301": {
+    "code": "G301",
     "name": "Godsmack",
     "song": "Cryin' Like A Bitch",
     "guitar": "#0C090A"
   },
-  "G202": {
-    "code": "G202",
+  "G302": {
+    "code": "G302",
     "name": "Godsmack",
     "song": "I Stand Alone",
     "guitar": "#0C090A"
   },
-  "G203": {
-    "code": "G203",
+  "G303": {
+    "code": "G303",
     "name": "Godsmack",
     "song": "Love-Hate-Sex-Pain",
     "guitar": "#0C090A"
   },
-  "G301": {
-    "code": "G301",
+  "G401": {
+    "code": "G401",
     "name": "Gojira",
     "song": "Esoteric Surgery",
     "guitar": "#B22222"
   },
-  "G302": {
-    "code": "G302",
+  "G402": {
+    "code": "G402",
     "name": "Gojira",
     "song": "The Gift Of Guilt",
     "guitar": "#0C090A"
   },
-  "G303": {
-    "code": "G303",
+  "G403": {
+    "code": "G403",
     "name": "Gojira",
     "song": "L'enfant Sauvage",
     "guitar": "#0C090A"
   },
-  "G304": {
-    "code": "G304",
+  "G404": {
+    "code": "G404",
     "name": "Gojira",
     "song": "Pray",
     "guitar": "#0C090A"
   },
-  "G401": {
-    "code": "G401",
+  "G501": {
+    "code": "G501",
     "name": "Guano Apes",
     "song": "Break The Line",
     "guitar": "#0C090A"
@@ -839,6 +875,12 @@
     "song": "Survival",
     "guitar": "#0C090A"
   },
+  "I201": {
+    "code": "I201",
+    "name": "Interpol",
+    "song": "The Rover",
+    "guitar": "#B22222"
+  },
   "J101": {
     "code": "J101",
     "name": "Jinjer",
@@ -850,6 +892,12 @@
     "name": "Jinjer",
     "song": "Scissors",
     "guitar": "#0C090A"
+  },
+  "K101": {
+    "code": "K101",
+    "name": "Kasabian",
+    "song": "treat",
+    "guitar": "#B22222"
   },
   "L101": {
     "code": "L101",
