@@ -818,23 +818,35 @@
   "G401": {
     "code": "G401",
     "name": "Gojira",
-    "song": "Esoteric Surgery",
+    "song": "A Sight To Behold",
     "guitar": "#B22222"
   },
   "G402": {
     "code": "G402",
     "name": "Gojira",
-    "song": "The Gift Of Guilt",
-    "guitar": "#0C090A"
+    "song": "Esoteric Surgery",
+    "guitar": "#B22222"
   },
   "G403": {
     "code": "G403",
     "name": "Gojira",
-    "song": "L'enfant Sauvage",
+    "song": "The Gift Of Guilt",
     "guitar": "#0C090A"
   },
   "G404": {
     "code": "G404",
+    "name": "Gojira",
+    "song": "L'enfant Sauvage",
+    "guitar": "#0C090A"
+  },
+  "G405": {
+    "code": "G405",
+    "name": "Gojira",
+    "song": "Only Pain",
+    "guitar": "#B22222"
+  },
+  "G406": {
+    "code": "G406",
     "name": "Gojira",
     "song": "Pray",
     "guitar": "#0C090A"
@@ -877,12 +889,24 @@
   },
   "J101": {
     "code": "J101",
+    "name": "Jack White",
+    "song": "Over And Over And Over",
+    "guitar": "#B22222"
+  },
+  "J201": {
+    "code": "J201",
+    "name": "Jeff Buckley",
+    "song": "Eternal Life",
+    "guitar": "#B22222"
+  },
+  "J301": {
+    "code": "J301",
     "name": "Jinjer",
     "song": "On the Top",
     "guitar": "#0C090A"
   },
-  "J102": {
-    "code": "J102",
+  "J302": {
+    "code": "J302",
     "name": "Jinjer",
     "song": "Scissors",
     "guitar": "#0C090A"
@@ -890,59 +914,83 @@
   "K101": {
     "code": "K101",
     "name": "Kasabian",
+    "song": "Let’s Roll Just Like We Used To",
+    "guitar": "#B22222"
+  },
+  "K102": {
+    "code": "K102",
+    "name": "Kasabian",
     "song": "treat",
     "guitar": "#B22222"
   },
   "L101": {
     "code": "L101",
+    "name": "Lana Del Rey",
+    "song": "West Coast",
+    "guitar": "#B22222"
+  },
+  "L202": {
+    "code": "L202",
+    "name": "The Last Shadow Puppets",
+    "song": "Separate And Ever Deadly",
+    "guitar": "#B22222"
+  },
+  "L203": {
+    "code": "L203",
+    "name": "The Last Shadow Puppets",
+    "song": "Standing Next To Me",
+    "guitar": "#B22222"
+  },
+  "L301": {
+    "code": "L301",
     "name": "Like Moth To Flames",
     "song": "Views From Halfway Down",
     "guitar": "#0C090A"
   },
-  "L201": {
-    "code": "L201",
+  "L401": {
+    "code": "L401",
     "name": "Linkin Park",
     "song": "By Myself",
     "guitar": "#0C090A"
   },
-  "L202": {
-    "code": "L202",
+  "L402": {
+    "code": "L402",
     "name": "Linkin Park",
     "song": "Don't Stay",
     "guitar": "#0C090A"
   },
-  "L203": {
-    "code": "L203",
+  "L403": {
+    "code": "L403",
     "name": "Linkin Park",
     "song": "Figure.09",
     "guitar": "#0C090A"
   },
-  "L204": {
-    "code": "L204",
+  "L404": {
+    "code": "L404",
     "name": "Linkin Park",
     "song": "Given Up",
     "guitar": "#0C090A"
   },
-  "L205": {
-    "code": "L205",
+  "L405": {
+    "code": "L405",
     "name": "Linkin Park",
     "song": "Guilty All The Same",
     "guitar": "#0C090A"
   },
-  "L206": {
-    "code": "L206",
+  "L406": {
+    "code": "L406",
     "name": "Linkin Park",
     "song": "Lying From You",
     "guitar": "#0C090A"
   },
-  "L301": {
-    "code": "L301",
+  "L501": {
+    "code": "L501",
     "name": "Lostprophets",
     "song": "Shinobi vs Dragon Ninja",
     "guitar": "#0C090A"
   },
-  "L302": {
-    "code": "L302",
+  "L502": {
+    "code": "L502",
     "name": "Lostprophets",
     "song": "To Hell We Ride",
     "guitar": "#0C090A"
