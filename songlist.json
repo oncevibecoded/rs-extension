@@ -920,6 +920,12 @@
   "K102": {
     "code": "K102",
     "name": "Kasabian",
+    "song": "SUPERPOWERS",
+    "guitar": "#B22222"
+  },
+  "K103": {
+    "code": "K103",
+    "name": "Kasabian",
     "song": "treat",
     "guitar": "#B22222"
   },
@@ -927,6 +933,12 @@
     "code": "L101",
     "name": "Lana Del Rey",
     "song": "West Coast",
+    "guitar": "#B22222"
+  },
+  "L201": {
+    "code": "L201",
+    "name": "The Last Shadow Puppets",
+    "song": "My Mistakes Were Made For You",
     "guitar": "#B22222"
   },
   "L202": {
@@ -1003,42 +1015,48 @@
   },
   "M201": {
     "code": "M201",
-    "name": "Movements",
-    "song": "Everything Is Fine",
-    "guitar": "#B22222"
-  },
-  "M202": {
-    "code": "M202",
-    "name": "Movements",
-    "song": "Live By The Sword",
+    "name": "Marmozets",
+    "song": "Cut Back",
     "guitar": "#B22222"
   },
   "M301": {
     "code": "M301",
+    "name": "Movements",
+    "song": "Everything Is Fine",
+    "guitar": "#B22222"
+  },
+  "M302": {
+    "code": "M302",
+    "name": "Movements",
+    "song": "Live By The Sword",
+    "guitar": "#B22222"
+  },
+  "M401": {
+    "code": "M401",
     "name": "Muse",
     "song": "Assassin",
     "guitar": "#0C090A"
   },
-  "M302": {
-    "code": "M302",
+  "M402": {
+    "code": "M402",
     "name": "Muse",
     "song": "Liquid State",
     "guitar": "#0C090A"
   },
-  "M303": {
-    "code": "M303",
+  "M403": {
+    "code": "M403",
     "name": "Muse",
     "song": "MK Ultra",
     "guitar": "#0C090A"
   },
-  "M304": {
-    "code": "M304",
+  "M404": {
+    "code": "M404",
     "name": "Muse",
     "song": "The Handler",
     "guitar": "#0C090A"
   },
-  "M305": {
-    "code": "M305",
+  "M405": {
+    "code": "M405",
     "name": "Muse",
     "song": "The Small Print",
     "guitar": "#0C090A"
