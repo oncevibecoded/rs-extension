@@ -1009,57 +1009,75 @@
   },
   "M101": {
     "code": "M101",
+    "name": "Maneskin",
+    "song": "FOR YOUR LOVE",
+    "guitar": "#B22222"
+  },
+  "M201": {
+    "code": "M201",
     "name": "Marilyn Manson",
     "song": "Exit Wound",
     "guitar": "#0C090A"
   },
-  "M201": {
-    "code": "M201",
+  "M301": {
+    "code": "M301",
     "name": "Marmozets",
     "song": "Cut Back",
     "guitar": "#B22222"
   },
-  "M301": {
-    "code": "M301",
-    "name": "Movements",
-    "song": "Everything Is Fine",
-    "guitar": "#B22222"
-  },
   "M302": {
     "code": "M302",
-    "name": "Movements",
-    "song": "Live By The Sword",
+    "name": "Marmozets",
+    "song": "Major System Error",
     "guitar": "#B22222"
   },
   "M401": {
     "code": "M401",
+    "name": "Movements",
+    "song": "Everything Is Fine",
+    "guitar": "#B22222"
+  },
+  "M402": {
+    "code": "M402",
+    "name": "Movements",
+    "song": "Live By The Sword",
+    "guitar": "#B22222"
+  },
+  "M501": {
+    "code": "M501",
     "name": "Muse",
     "song": "Assassin",
     "guitar": "#0C090A"
   },
-  "M402": {
-    "code": "M402",
+  "M502": {
+    "code": "M502",
     "name": "Muse",
     "song": "Liquid State",
     "guitar": "#0C090A"
   },
-  "M403": {
-    "code": "M403",
+  "M503": {
+    "code": "M503",
     "name": "Muse",
     "song": "MK Ultra",
     "guitar": "#0C090A"
   },
-  "M404": {
-    "code": "M404",
+  "M504": {
+    "code": "M504",
     "name": "Muse",
     "song": "The Handler",
     "guitar": "#0C090A"
   },
-  "M405": {
-    "code": "M405",
+  "M505": {
+    "code": "M505",
     "name": "Muse",
     "song": "The Small Print",
     "guitar": "#0C090A"
+  },
+  "M601": {
+    "code": "M601",
+    "name": "My Chemical Romance",
+    "song": "Cemetery Drive",
+    "guitar": "#B22222"
   },
   "N101": {
     "code": "N101",
@@ -1531,12 +1549,18 @@
   },
   "W201": {
     "code": "W201",
+    "name": "Windwaker",
+    "song": "GIRLS",
+    "guitar": "#B22222"
+  },
+  "W301": {
+    "code": "W301",
     "name": "Within Reach",
     "song": "Liar And The Host",
     "guitar": "#0C090A"
   },
-  "W301": {
-    "code": "W301",
+  "W401": {
+    "code": "W401",
     "name": "Word Alive",
     "song": "Dark Matter",
     "guitar": "#0C090A"
